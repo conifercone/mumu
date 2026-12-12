@@ -39,7 +39,7 @@ tikaVersion = '4.2.0'
 cosidVersion = '4.1.1'
 otelLog4j2AppenderVersion = '2.34.0-alpha'
 # bom version
-grpcBomVersion = '1.85.1'
+grpcBomVersion = '1.86.0'
 guavaBomVersion = '33.8.0-jre'
 protobufBomVersion = '4.36.2'
 awssdkBomVersion = '2.59.16'
