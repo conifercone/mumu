@@ -1,5 +1,5 @@
 [versions]
-springbootVersion = "4.2.0"
+springbootVersion = "4.2.1"
 springCloudVersion = "2026.0.0"
 # dependence version
 apiguardianVersion = '1.1.2'
